@@ -2,7 +2,6 @@
 
 <div align="center">
 
-![ORoXLAB Banner](file:///home/safin313/.gemini/antigravity-ide/brain/3f2147f4-8d1a-4354-a575-604692c24e0f/oroxlab_new_components_canvas.png)
 
 ### *Next-Generation Browser-Based Embedded Systems & Robotics Laboratory*
 
@@ -14,7 +13,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-3776ab?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-amber?style=for-the-badge)](LICENSE)
 
-[**Explore Live Demo**](http://127.0.0.1:5173) • [**Quickstart**](#-quick-start) • [**Component Catalog**](#-hardware-component-catalog) • [**Laws & Math Studio**](#-robotics-and-electrical-laws-studio) • [**Deployment**](#-deployment-guide)
+[**Explore Live Demo**](https://o-ro-x-lab.vercel.app) • [**Quickstart**](#-quick-start) • [**Component Catalog**](#-hardware-component-catalog) • [**Laws & Math Studio**](#-robotics-and-electrical-laws-studio) • [**Deployment**](#-deployment-guide)
 
 </div>
 
@@ -44,15 +43,12 @@ Whether you are modeling an autonomous two-wheel line-follower robot, tuning a c
 ## 📸 Studio Gallery
 
 ### 1. Interactive Circuit Canvas & Precision Spline Routing
-![Circuit Canvas](file:///home/safin313/.gemini/antigravity-ide/brain/3f2147f4-8d1a-4354-a575-604692c24e0f/oroxlab_new_components_canvas.png)
 *Realistic 5mm RGB LED, 1.3" IPS display, TP4056 Type-C charger, 600mAh LiPo pouch cell, and SW-420 vibration sensor wired to DOIT ESP32 DevKit V1.*
 
 ### 2. Component Inspector & Interactive Controls
-![Component Inspector](file:///home/safin313/.gemini/antigravity-ide/brain/3f2147f4-8d1a-4354-a575-604692c24e0f/oroxlab_tp4056_inspector.png)
 *Live interactive controls for battery state of charge, USB plug-in state, trimmer potentiometer sensitivity, and real-time pin telemetry.*
 
 ### 3. Component Library Drawer (Power & Displays)
-![Power Components](file:///home/safin313/.gemini/antigravity-ide/brain/3f2147f4-8d1a-4354-a575-604692c24e0f/oroxlab_parts_power.png)
 *Quick-search hardware catalog categorized by Power, Displays, Sensors, Motors, Inputs, and Passives.*
 
 ---
@@ -198,7 +194,7 @@ graph TD
    npm install
    npm run dev
    ```
-   *Frontend Studio will launch at `http://127.0.0.1:5173`.*
+   *Frontend Studio will launch at `https://o-ro-x-lab.vercel.app`.*
 
 ---
 
